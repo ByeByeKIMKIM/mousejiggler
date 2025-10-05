@@ -1,0 +1,17 @@
+✅ Free Version	
+Basic Mouse Mover (full screen)	
+Basic Auto Typer (random characters)
+Fixed, reasonable delays	
+Run one module at a time	
+
+⭐ Paid (Pro) Version
+Custom Bounding Box (confine movement to a specific app or area)
+Custom Text Lists (cycle through specific words/phrases from a file)
+Timing & Control	
+Adjustable Delays (for mouse movement, typing, and pauses)
+Advanced Features	
+Run both modules simultaneously
+
+	-	Scheduler (e.g., run automatically from 9 AM to 5 PM on weekdays)
+	-	Profiles/Presets (save and load different configurations for different tasks)
+	-	"Stealth Mode" (add more human-like randomness to movements and typing)

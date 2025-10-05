@@ -1,0 +1,3 @@
+([('Notepad',
+   '/Users/kimkim/Projects/Jiggler_Code/dist/Notepad',
+   'EXECUTABLE')],)

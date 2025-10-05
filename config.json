@@ -1,0 +1,24 @@
+{
+  "is_pro": true,
+  "license_key": "56ACA590-5A89-475E-9F83-196533205C8B",
+  "mouse_mover": {
+    "enabled": false,
+    "delay_seconds": 4.0,
+    "use_custom_boundary": false,
+    "boundary_box": {
+      "left": 100,
+      "top": 100,
+      "width": 800,
+      "height": 600
+    }
+  },
+  "auto_typer": {
+    "enabled": true,
+    "delay_seconds": 4.0,
+    "use_custom_list": false,
+    "custom_list": [
+      "Default message 1",
+      "Default message 2"
+    ]
+  }
+}
